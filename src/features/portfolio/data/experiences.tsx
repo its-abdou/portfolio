@@ -26,6 +26,7 @@ export const EXPERIENCES: Experience[] = [
           "Next.js",
           "FastAPI",
           "PostgreSQL",
+          "Scrum",
         ],
         isExpanded: true,
       },
@@ -56,11 +57,11 @@ export const EXPERIENCES: Experience[] = [
     positions: [
       {
         id: "1",
-        title: "Software Engineering Intern",
-        employmentPeriod: { start: "07.2024", end: "08.2024" },
+        title: "Software Development Intern",
+        employmentPeriod: { start: "01.2025", end: "02.2025" },
         employmentType: "Internship",
         icon: <CodeXmlIcon />,
-        description: `- Developed a Python application to automate banking file processing.\n - Automated manual workflows to improve operational efficiency.\n - Designed UML models and participated in software architecture planning.\n - Collaborated with engineers during requirements analysis and system design.`,
+        description: `- Information Systems Development and Integration department.\n - Automated the conversion of Excel files into bank-transfer files.\n - Contributed to requirements analysis and UML modeling.`,
         skills: [
           "Python",
           "Software Engineering",
@@ -77,8 +78,20 @@ export const EXPERIENCES: Experience[] = [
     companyName: "Education",
     positions: [
       {
+        id: "3",
+        title: "Master's Degree in Data Science (M1)",
+        employmentPeriod: {
+          start: "09.2026",
+        },
+        icon: <GraduationCapIcon />,
+        description: `- Co-delivered by Université de Lille, École Centrale de Lille and IMT Nord Europe (Lille, France).`,
+        skills: ["Data Science", "Machine Learning", "Deep Learning"],
+        isExpanded: true,
+      },
+      {
         id: "2",
-        title: "Information Systems Engineering",
+        title:
+          "Engineering Degree – Information Systems Engineering & Management",
         employmentPeriod: {
           start: "09.2023",
           end: "06.2026",
@@ -93,7 +106,6 @@ export const EXPERIENCES: Experience[] = [
           "Databases",
           "Mobile Development",
         ],
-        isExpanded: true,
       },
       {
         id: "1",
