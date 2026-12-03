@@ -10,39 +10,43 @@ export const USER: User = {
   bio: "Creating systems that solve real problems.",
   flipSentences: [
     "Creating systems that solve real problems.",
-    "Software Engineer",
-    "AI & Systems Enthusiast",
+    "Deep Learning & ML Engineer",
+    "Data Science Student @ Lille",
   ],
-  address: "Oran, Algeria",
-  phoneNumber: "KzIxMzc5MTM4NDE5Mw==", //  base64 encoded
-  email: "YWJkZXNzYW1lZDYzMEBnbWFpbC5jb20=", // base64 encoded
+  address: "Lille, France",
+  phoneNumber: "KzMzNzUxNTc4NTEw", //  base64 encoded
+  email: "YWJkZXNzYW1lZC5iZW5haWRqYS5ldHVAdW5pdi1saWxsZS5mcg==", // base64 encoded
   website: "https://its-abdou.tech",
   resumeUrl: "/docs/resume.pdf",
-  jobTitle: "Engineering Student",
+  jobTitle: "Data Science Master's Student",
   jobs: [
     {
-      title: "Engineering Student",
-      company: "ENPO",
-      website: "https://www.enp-oran.dz",
+      title: "M1 Data Science Student",
+      company: "Université de Lille",
+      website: "https://www.univ-lille.fr",
       experienceId: "education",
     },
   ],
   about: `
-- **Full-Stack Developer & Engineering Student** passionate about building **scalable**, high-quality digital products.  
-- Skilled in **React**, **Next.js**, **TypeScript**, **Express**, and **Laravel**; developing modern, user-centric web applications with strong attention to structure and performance.
-- Currently exploring **AI**, **cloud**, and **mobile development**, always learning, building, and pushing my limits through real-world projects.
+- **Engineering graduate** in Information Systems Engineering & Management (ENPO), currently pursuing an **M1 in Data Science** at Université de Lille, École Centrale de Lille and IMT Nord Europe.
+- Hands-on experience in **deep learning**, **model training**, and **AI application development** through a final-year AI internship, personal projects, and collaborative work on language models.
+- Strong software engineering background: **Python**, **PyTorch**, backend development, and LLM tooling (**Hugging Face**, **Unsloth**, **vLLM**, **LangGraph**).
+- Currently **seeking an internship in Deep Learning or Machine Learning**.
 `,
   avatar: "https://avatars.githubusercontent.com/u/152995137?v=4",
   ogImage: "/images/og-v2.png",
-  timeZone: "Africa/Algiers",
+  timeZone: "Europe/Paris",
   keywords: [
     "abdessamed benaidja",
     "abdessamed",
     "benaidja",
     "its-abdou",
-    "fullstack developer",
+    "data science",
+    "machine learning",
+    "deep learning",
     "enpo",
     "oran",
+    "lille",
   ],
   dateCreated: "2023-10-20",
 }
